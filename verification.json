@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-10",
+  "scope": "read-back registry.json and index.html; arithmetic checks only",
+  "registry_rows": 71,
+  "distinct_ids": 71,
+  "task_groups": 14,
+  "task_counts": {
+    "POS": 2,
+    "NER": 5,
+    "WS": 2,
+    "Parsing": 4,
+    "RE": 1,
+    "STS": 2,
+    "NLI": 4,
+    "Classification": 2,
+    "Sentiment": 10,
+    "QA/MRC": 18,
+    "MT": 3,
+    "Summarization": 3,
+    "Legal": 11,
+    "Fact-checking": 4
+  },
+  "core_count": 20,
+  "applied_count": 51,
+  "critical_groups": 5,
+  "qa_legal_count": 29,
+  "link_status_counts": {
+    "D": 5,
+    "G": 28,
+    "C": 35,
+    "U": 3
+  },
+  "source_citations": 71,
+  "paper_pointers": 41,
+  "raw_dataset_downloads": 0,
+  "model_benchmarks": 0,
+  "html_sections_present": true
+}
